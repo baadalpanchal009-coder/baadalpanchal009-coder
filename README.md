@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Baadal Panchal! 👋
 
-<!--
-**baadalpanchal009-coder/baadalpanchal009-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🐍 Python Developer | Django Developer
 
-Here are some ideas to get you started:
+I'm a passionate Python Developer interested in building web applications and working with data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Skills & Technologies
+
+- **Programming:** Python
+- **Web Development:** Django, HTML, CSS, FastAPI
+- **Data Analysis:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Database:** SQLite
+
+### 💻 My Projects
+
+**1. Food Cart Management System**
+- Developed using Python and Django.
+- Food product and cart management.
+
+**2. Furniture Products Management System**
+- Developed using Python and Django.
+- Furniture product management.
+
+### 📚 Currently Learning
+- REST API
+- FastAPI
+- Full Stack Development
+
+### 📫 Connect With Me
+- Email: baadalpanchal009@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
